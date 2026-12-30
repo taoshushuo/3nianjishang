@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#58CC02"/>
+  <rect x="0" y="458" width="512" height="54" rx="28" fill="#46A302" opacity="0.45"/>
+  <!-- Open calligraphy book / inkstone emblem -->
+  <g transform="translate(256, 252)">
+    <!-- Soft outer glow card -->
+    <rect x="-152" y="-132" width="304" height="264" rx="44" fill="#FFFFFF"/>
+    <rect x="-152" y="102" width="304" height="30" rx="22" fill="#E8ECF2" opacity="0.7"/>
+    <!-- Subtle red Tian-zi-ge cross lines -->
+    <line x1="-108" y1="0" x2="108" y2="0" stroke="#DC2626" stroke-opacity="0.2" stroke-width="4" stroke-dasharray="10 10"/>
+    <line x1="0" y1="-96" x2="0" y2="96" stroke="#DC2626" stroke-opacity="0.2" stroke-width="4" stroke-dasharray="10 10"/>
+    <!-- Stylized Brush character "砚" inkstone emblem -->
+    <circle cx="-54" cy="-34" r="14" fill="#1A222D"/>
+    <rect x="-82" y="-44" width="58" height="20" rx="10" fill="#1A222D"/>
+    <path d="M-64 -26 L-78 60" stroke="#1A222D" stroke-width="16" stroke-linecap="round"/>
+    <rect x="-66" y="4" width="44" height="62" rx="10" fill="none" stroke="#1A222D" stroke-width="16"/>
+    <!-- Right side stylized jade brush / "见" stroke -->
+    <path d="M18 -56 L86 -56 L86 24" fill="none" stroke="#1A222D" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M18 -56 L18 24" fill="none" stroke="#1A222D" stroke-width="16" stroke-linecap="round"/>
+    <path d="M40 -14 Q36 52 -6 76" fill="none" stroke="#46A302" stroke-width="18" stroke-linecap="round"/>
+    <path d="M62 -14 L62 56 Q62 72 88 72 L100 72" fill="none" stroke="#46A302" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Small golden seal dot -->
+    <circle cx="96" cy="-76" r="18" fill="#FF9600"/>
+  </g>
+</svg>

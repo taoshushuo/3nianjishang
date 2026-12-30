@@ -1,0 +1,6 @@
+{
+  "name": "砚池学堂 · 三年级上册语文期末闯关",
+  "description": "基于三年级上册期末复习要点的学习、练习、模拟测试与错题复习游戏化网站。",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
